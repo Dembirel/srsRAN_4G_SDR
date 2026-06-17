@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.so.*
+
+# Runtime logs and metrics
+run_logs/
+*.log
+*.csv
+!configs/sdr/user_db.csv
+*.pcap
+*.pcapng
+*.trace
+core
+core.*
+
+# Local GUI/runtime state
+imgui.ini
+.ctxt
+
+# Keep local UHD images in repo for fast deploy to another PC
+!uhd_images/
+!uhd_images/*
+
+
+# Editor/OS noise
+.DS_Store
+*.swp
+*~
